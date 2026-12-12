@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.28.0.schema.json
 
 PackageIdentifier: SaeedAghdam.TraverseSystem
-PackageVersion: 0.20.3
+PackageVersion: 0.20.4
 InstallerType: wix
 Scope: machine
 MinimumOSVersion: 10.0.22000.0
@@ -11,9 +11,9 @@ InstallModes:
 Installers:
   - Architecture: x64
     InstallerLocale: en-US
-    InstallerUrl: https://github.com/saeedmaghdam/Traverse-Downloads/releases/download/v0.20.3/Traverse-System-0.20.3.msi
-    InstallerSha256: 0024268E3722BA527E3B0EEC178DB13618179015E23DD2DEAD8D0B143BB0F4C5
-    ProductCode: '{9566D8F7-C963-46DB-B1E9-DB38B41810FE}'
+    InstallerUrl: https://github.com/saeedmaghdam/Traverse-Downloads/releases/download/v0.20.4/Traverse-System-0.20.4.msi
+    InstallerSha256: 3EA93A6163F8AF017DBFB7124919663E3FF60FDB3A662A257701720E75F48076
+    ProductCode: '{9D098BA1-3ED5-4D1B-BF05-AF8D5A6C32A6}'
     AppsAndFeaturesEntries:
       - UpgradeCode: '{BD091D57-19C8-4641-9CAA-3E861F7E0B9C}'
 ManifestType: installer
